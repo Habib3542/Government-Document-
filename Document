@@ -1,0 +1,77 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loading...</title>
+
+<style>
+    body {
+        margin: 0;
+        background: black;
+        color: white;
+        font-family: Arial;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    #normal {
+        margin-top: 40vh;
+        font-size: 24px;
+    }
+
+    #joker {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: none;
+        background: black;
+    }
+
+    #joker img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #text {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        font-size: 40px;
+        color: red;
+        font-weight: bold;
+        transform: translateY(-50%);
+    }
+</style>
+
+</head>
+
+<body>
+
+<div id="normal">
+    Loading... Please wait 😇
+</div>
+
+<div id="joker">
+    <img src="https://i.imgur.com/6X4XQbM.jpg" alt="joker">
+    <div id="text">APRIL FOOL 😂</div>
+</div>
+
+<audio id="sound" src="https://www.myinstants.com/media/sounds/horror-scream.mp3"></audio>
+
+<script>
+    // 3 seconds baad prank start
+    setTimeout(() => {
+        document.getElementById("normal").style.display = "none";
+        document.getElementById("joker").style.display = "block";
+
+        let sound = document.getElementById("sound");
+        sound.play();
+    }, 3000);
+</script>
+
+</body>
+</html>
